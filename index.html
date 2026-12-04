@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Annoos | Mechanical Engineer</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Arial,sans-serif;
+ background:#0b1421;color:#eaf0f6;
+ line-height:1.6
+}
+header{
+ position:fixed;top:0;width:100%;z-index:10;
+ background:rgba(11,20,33,.95);
+ border-bottom:1px solid #26384c;
+ padding:15px 7%;
+ display:flex;justify-content:space-between;align-items:center
+}
+.logo{font-size:20px;font-weight:bold;color:#58b5e9}
+nav a{
+ color:#dce6ef;text-decoration:none;
+ margin-left:22px;font-size:14px
+}
+nav a:hover{color:#58b5e9}
+section{padding:100px 9%;scroll-margin-top:65px}
+.hero{
+ min-height:100vh;display:flex;align-items:center;
+ background:radial-gradient(circle at 80% 40%,#183c58,#0b1421 55%)
+}
+.tag{color:#58b5e9;font-weight:bold;letter-spacing:2px}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.1;margin:15px 0}
+h2{font-size:32px;margin-bottom:25px}
+h3{color:#58b5e9;margin-bottom:8px}
+.hero p{max-width:620px;color:#b9c8d6;margin-bottom:25px}
+.btn{
+ display:inline-block;background:#2494cb;color:white;
+ padding:12px 23px;border-radius:6px;text-decoration:none;
+ margin:5px 8px 5px 0;font-weight:bold
+}
+.btn.outline{background:transparent;border:1px solid #58b5e9}
+.container{max-width:1100px;margin:auto}
+.muted{color:#aebdcb}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:20px
+}
+.card{
+ background:#142438;border:1px solid #29415a;
+ border-radius:12px;padding:24px;
+ transition:.3s
+}
+.card:hover{transform:translateY(-5px);border-color:#58b5e9}
+.skill{
+ display:inline-block;background:#203d55;
+ padding:8px 13px;border-radius:5px;margin:5px;
+ color:#d9efff
+}
+.timeline{border-left:2px solid #58b5e9;padding-left:22px}
+footer{
+ text-align:center;padding:25px;
+ border-top:1px solid #26384c;color:#91a5b8
+}
+#top{color:#58b5e9}
+@media(max-width:650px){
+ header{padding:12px 5%}
+ nav a{margin-left:9px;font-size:11px}
+ section{padding:85px 6%}
+ .hero{min-height:90vh}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">MA.</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <div class="container">
+  <div class="tag">MECHANICAL ENGINEERING STUDENT</div>
+  <h1>MOHAMED<br><span id="top">ANNOOS A</span></h1>
+  <h3>Mechanical Engineering | CAD Design Enthusiast</h3>
+  <p>
+   Diploma Mechanical Engineering student with advanced AutoCAD
+   skills and an interest in mechanical design, technical drafting
+   and engineering innovation.
+  </p>
+  <a href="#projects" class="btn">View My Projects</a>
+  <a href="#contact" class="btn outline">Contact Me</a>
+ </div>
+</section>
+
+<section id="about">
+ <div class="container">
+  <h2>About Me</h2>
+  <p class="muted">
+   I am a Diploma Mechanical Engineering student at SSM Polytechnic
+   College, Tirur. I have an interest in CAD design, engineering
+   drawing and mechanical systems. I am eager to improve my technical
+   knowledge and develop a career in mechanical design.
+  </p>
+  <br>
+  <div class="grid">
+   <div class="card">
+    <h3>Education</h3>
+    <p>Diploma in Mechanical Engineering</p>
+    <p class="muted">SSM Polytechnic College, Tirur</p>
+    <p class="muted">5th Semester | Expected 2027</p>
+   </div>
+   <div class="card">
+    <h3>Location</h3>
+    <p>Malappuram, Kerala</p>
+    <p class="muted">India</p>
+   </div>
+   <div class="card">
+    <h3>Career Goal</h3>
+    <p>Mechanical CAD Designer</p>
+    <p class="muted">Mechanical Design & Drafting</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="container">
+  <h2>Technical Skills</h2>
+  <div class="card">
+   <h3>Software Skills</h3>
+   <span class="skill">AutoCAD – Advanced</span>
+  </div>
+  <br>
+  <div class="card">
+   <h3>Engineering Skills</h3>
+   <span class="skill">Engineering Drawing</span>
+   <span class="skill">Workshop Practice</span>
+   <span class="skill">Mechanical Design Fundamentals</span>
+   <span class="skill">Technical Drafting</span>
+  </div>
+  <br>
+  <div class="card">
+   <h3>Areas of Interest</h3>
+   <span class="skill">2D Drafting</span>
+   <span class="skill">3D Modelling</span>
+   <span class="skill">Machine Component Design</span>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="container">
+  <h2>My Project</h2>
+  <div class="grid">
+   <div class="card">
+    <h3>Oil-Drum Shelf</h3>
+    <p class="muted">
+     Design and fabrication of a shelf using a metal oil drum.
+     This academic project provided practical exposure to basic
+     design, fabrication and workshop practices.
+    </p>
+    <br>
+    <span class="skill">Mechanical Project</span>
+    <span class="skill">Fabrication</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container">
+  <h2>Contact Me</h2>
+  <div class="card">
+   <p><b>Name:</b> Mohamed Annoos A</p>
+   <p><b>Phone:</b> 8891408772</p>
+   <p><b>Email:</b> mmohammedannoos@gmail.com</p>
+   <p><b>Location:</b> Malappuram, Kerala</p>
+   <br>
+   <a class="btn" href="mailto:mmohammedannoos@gmail.com">
+    Send Email
+   </a>
+   <a class="btn outline"
+    href="https://linkedin.com/in/mohammed-annoos-undefined-72179a428"
+    target="_blank">LinkedIn Profile</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <p>© <span id="year"></span> Mohamed Annoos A | Personal Portfolio</p>
+ <p>Mechanical Engineering • CAD Design</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+ new Date().getFullYear();
+
+// Smooth section navigation
+document.querySelectorAll('nav a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  document.querySelectorAll('nav a').forEach(a=>{
+   a.style.color='';
+  });
+  link.style.color='#58b5e9';
+ });
+});
+</script>
+
+</body>
+</html>
